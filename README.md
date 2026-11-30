@@ -24,16 +24,13 @@ Here are some ideas to get you started:
 
 
 
-### ⚡ Languages
-      -Java
-      -C++
+### ⚡ Languages I'm Actively Working In
       -Python
       -HTML
-      -JavaScript
-      -CSS
       -Ruby
-      -Matlab
-      -Haskel
+      -GDScript
+      -React
+      -Rust
       
 
 
