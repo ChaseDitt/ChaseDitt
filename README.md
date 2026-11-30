@@ -25,11 +25,11 @@ Here are some ideas to get you started:
 
 
 ### ⚡ Languages I'm Actively Working In
-      -Python
-      -HTML
       -Ruby
-      -GDScript
+      -HTML
       -React
+      -GDScript
+      -Python
       -Rust
       
 
