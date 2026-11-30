@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-🔬 I’m currently employeed at ClientCircle in Des Moines Iowa as a Reliability Engineer. 
+🔬 I’m currently employeed at ClientCircle in Des Moines Iowa as a Software Engineer. 
 
 
 
