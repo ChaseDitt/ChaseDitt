@@ -10,9 +10,9 @@ My work repos are private, so here's the short version of what I spend my time o
 - **Mission Control** — an internal Electron, React, and TypeScript desktop app I build for our engineering team's bug tracking, PRs, monitoring, and AI-assisted fixes (390+ merged PRs)
 
 ## Projects :video_game:
-- I am currently working on getting my portfolio site up that is built with three.js, react3fiber, and rapier. It will focus on showcasing coding projects I work on, blender art I make by hand, and my progress as an indie game dev, So stay tuned for that.
+- I am currently working on getting my portfolio site up that is built with webgl, three.js, react3fiber, and rapier. It will focus on showcasing coding projects I work on, blender art I make by hand, and my progress as an indie game dev.c x
+- **[3D Portfolio Site](https://chaseditt.com)** — Interactive 3D portfolio built with React, TypeScript, Three.js, React Three Fiber, Rapier physics, and Blender.
 <!--
-- **[3D Portfolio Site](https://your-portfolio-link.com)** — Interactive 3D portfolio built with React, TypeScript, Three.js, React Three Fiber, Rapier physics, and Blender. *(Add a screenshot or GIF once it's live)*
 - **[Indie Game Name](https://your-game-link.com)** — Short 1-line description of what it is and what engine/tools you used.
 - **[Another Project or 3D Showcase](https://github.com/ChaseDitt/repo-name)** — Short 1-line description.
 -->
